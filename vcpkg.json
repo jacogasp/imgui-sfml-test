@@ -1,0 +1,7 @@
+{
+  "name": "imgui-sfml-test",
+  "dependencies": [
+    "doctest",
+    "imgui-sfml"
+  ]
+}
